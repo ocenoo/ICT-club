@@ -24,7 +24,7 @@
         try {
           const stored = localStorage.getItem('theme');
           if (stored === 'dark') {
-            document.documentElement.classList.add('dark');
+            document.documentElement.classList.add('light');
             return;
           }
           if (stored === 'light') {
@@ -33,7 +33,7 @@
           }
           // No stored preference -> respect system preference
           if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-            document.documentElement.classList.add('dark');
+            document.documentElement.classList.add('light');
           }
         } catch (e) {
           // fail silently (don't block render)
