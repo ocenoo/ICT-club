@@ -3,13 +3,10 @@
   "type": "module",
   "version": "0.0.0",
   "private": true,
-  "homepage": "https://ocenoo.github.io/Viva-ICT-CLUB-Website",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist --no-history"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.1.2",
@@ -48,7 +45,6 @@
     "autoprefixer": "^10.4.21",
     "eslint": "^8.57.1",
     "eslint-config-react-app": "^7.0.1",
-    "gh-pages": "^6.3.0",
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.17",
     "terser": "^5.39.0",
